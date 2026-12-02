@@ -1,0 +1,9 @@
+{
+  "name": "MaterialController.Editor",
+  "references": [
+    "MaterialController.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ]
+}

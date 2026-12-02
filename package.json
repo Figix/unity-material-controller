@@ -1,0 +1,19 @@
+{
+  "name": "com.figix.material-controller",
+  "license": "MIT",
+  "version": "0.1.0",
+  "displayName": "Material Controller",
+  "description": "Per-renderer material overrides, prefab previews and optional build-time baking.",
+  "unity": "6000.3",
+  "samples": [
+    {
+      "displayName": "Two Platforms",
+      "description": "A baked platform and an animated platform.",
+      "path": "Samples~/Two Platforms"
+    }
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Figix/unity-material-controller.git"
+  }
+}
